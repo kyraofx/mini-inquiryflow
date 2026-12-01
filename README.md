@@ -2,7 +2,7 @@
 
 An AI-powered customer inquiry organizer built with Python, Streamlit, and the Groq API.
 
-*Part of [The Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
+*Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** LLM Engineering  
 **Learning Focus:** LLM API Integration  
