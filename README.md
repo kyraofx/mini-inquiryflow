@@ -59,8 +59,8 @@ The uploaded CSV file must contain the following columns:
 Clone the repository:
 
 ```bash
-git clone https://github.com/kyraofx/inquiryflow.git
-cd inquiryflow
+git clone https://github.com/kyraofx/mini-inquiryflow.git
+cd mini-inquiryflow
 ```
 
 Create and activate a virtual environment:
