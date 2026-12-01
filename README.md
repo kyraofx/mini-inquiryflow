@@ -1,23 +1,29 @@
-
 # InquiryFlow
 
 An AI-powered customer inquiry organizer built with Python, Streamlit, and the Groq API.
-Creator note: This is one of the mini projects to help me understand api, llm, and python. 
+
+*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+
+**Category:** LLM Engineering  
+**Learning Focus:** LLM API Integration  
+**Created:** November 2026  
+**Status:** Completed  
+**Availability:** Local Only
 
 ## Overview
 
-InquiryFlow helps businesses organize customer inquiries by automatically classifying messages, assigning priorities, and suggesting next actions.
+InquiryFlow was created to explore LLM API integration, automated text classification, and data processing using Python.
 
-Users can upload a CSV file, analyze messages using AI, review the results in a web interface, and download the organized data.
+The application helps businesses organize customer inquiries by automatically classifying messages, assigning priorities, and suggesting next actions. Users can upload customer data, review AI-generated results, and download the processed information.
 
 ## Features
 
-- Upload customer inquiries from CSV files
+- Customer inquiry uploads through CSV files
 - AI-powered inquiry classification
 - Priority assignment: High, Medium, Low
-- Suggested next actions for support teams
+- AI-generated suggested next actions
 - Interactive Streamlit interface
-- Download analyzed results as CSV
+- Downloadable CSV results
 - Input validation and basic error handling
 
 ## Technologies
@@ -26,39 +32,71 @@ Users can upload a CSV file, analyze messages using AI, review the results in a 
 - Streamlit
 - pandas
 - Groq API
-- Open-weight LLM (GPT-OSS-20B)
-- JSON
+- GPT-OSS-20B
+- HTTP and JSON
 
 ## How It Works
 
-1. Upload a CSV containing customer IDs, names, and messages.
-2. Python reads the data using pandas.
-3. Customer messages are sent to the Groq API.
-4. The AI generates a category, priority, and suggested action.
-5. Results are displayed in Streamlit.
-6. Users can download the analyzed CSV.
-
-## Setup
-
-Install dependencies:
-
-    pip install -r requirements.txt
-
-Create a `.env` file containing:
-
-    GROQ_API_KEY=your_api_key
-
-Run the application:
-
-    streamlit run web_app.py
+1. The user uploads a CSV file containing customer inquiries.
+2. Python reads and processes the data using pandas.
+3. Customer messages are sent to the LLM through the Groq API.
+4. The model generates a category, priority, and suggested action.
+5. The processed results are displayed in the Streamlit interface.
+6. The user downloads the organized data as a CSV file.
 
 ## Input Format
 
-Required CSV columns:
+The uploaded CSV file must contain the following columns:
 
-- id
-- customer
-- message
+| Column | Description |
+|---|---|
+| `id` | Unique inquiry identifier |
+| `customer` | Customer name |
+| `message` | Customer inquiry or message |
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kyraofx/inquiryflow.git
+cd inquiryflow
+```
+
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create a `.env` file containing your Groq API key:
+
+```env
+GROQ_API_KEY=your_api_key
+```
+
+Run the application:
+
+```bash
+streamlit run web_app.py
+```
+
+The application opens in your browser. Upload a CSV file to begin processing customer inquiries.
+
+---
+
+### About MiniLab
+
+MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+
+Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
 
 ## Note
 
