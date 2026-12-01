@@ -2,7 +2,7 @@
 
 An AI-powered customer inquiry organizer built with Python, Streamlit, and the Groq API.
 
-*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+*Part of [The Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** LLM Engineering  
 **Learning Focus:** LLM API Integration  
@@ -92,9 +92,9 @@ The application opens in your browser. Upload a CSV file to begin processing cus
 
 ---
 
-### About MiniLab
+### About Workshop
 
-MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+Workshop is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
 Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
 
